@@ -78,8 +78,11 @@ h1{font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.04;letter-spacing:-.05em;mar
  </a>
  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
  <nav class="nav" id="nav" aria-label="Primary">
-  <a href="#supply-note">Supply Note</a><a href="#tray-grid">Tray Grid</a><a href="#seedling-choice">Seedling Choice</a>
-  <a href="#order-sizing">Order Sizing</a><a href="#config-slip">Config Slip</a>
+  <a href="#tray-grid">Tray Grid</a>
+  <a href="#supply-note">Supply Note</a>
+  <a href="#seedling-choice">Seedling Choice</a>
+  <a href="#order-sizing">Order Sizing</a>
+  <a href="#config-slip">Config Slip</a>
   <a class="nav-cta" href="#tray-grid">Explore Tray Grid</a>
  </nav>
 </div></header>
@@ -100,18 +103,20 @@ h1{font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.04;letter-spacing:-.05em;mar
  </div>
 </div></section>
 
-<section class="section" id="supply-note"><div class="wrap">
- <div class="section-head reveal"><div><span class="section-index">01 / Supply Note</span><h2>Size classes with fictional labels</h2></div><p class="section-note">Two seedling size classes are used throughout the proofs. The labels are fictional fixtures and the nominal widths are stated beside each class.</p></div>
- <div class="note-card reveal"><div><h3>Reusable trays, stated widths</h3><p>Reusable trays arranged for potted seedlings of different nominal widths. Designed for small nursery buyers. Cell width changes with the layout; the seedling class stays independent.</p></div><div class="size-list"><div class="size-row"><span>Small plug · label S-6</span><b>6 cm</b></div><div class="size-row"><span>Large pot · label L-9</span><b>9 cm</b></div><div class="size-row"><span>6-cell tray width</span><b>12 cm</b></div><div class="size-row"><span>12-cell tray width</span><b>7 cm</b></div></div></div>
-</div></section>
-
 <section class="section grid-section" id="tray-grid"><div class="wrap">
- <div class="section-head reveal"><div><span class="section-index">02 / Tray Grid</span><h2>Swap the fixture layout</h2></div><p class="section-note">Choose 6, 9 or 12 cells. The active choice is labelled and its dimensions sit beside the controls.</p></div>
+ <div class="section-head reveal"><div><span class="section-index">01 / Tray Grid</span><h2>Swap the fixture layout</h2></div><p class="section-note">Choose 6, 9 or 12 cells. The active choice is labelled and its dimensions sit beside the controls.</p></div>
  <div class="workspace">
   <div class="controls reveal"><h3>Cell count</h3><p class="hint">Layout and dimensions change together.</p><div class="choice-list" id="gridChoices" role="group" aria-label="Tray cell count selection"></div></div>
   <div class="result reveal" id="gridResult"><div class="result-top"><span class="result-label">Result · tray layout</span><span class="status-pill" id="gridStatus">Active layout: 9 cells</span></div><div class="visual" id="gridVisual" role="img" aria-label="Tray cell layout preview"></div><div class="readout"><span>Cells: <b id="gridCells">9</b></span><span class="sep">/</span><span>Layout: <b id="gridLayout">3 × 3</b></span><span class="sep">/</span><span>Dimensions: <b id="gridDims">27 × 27</b> cm</span></div></div>
  </div>
 </div></section>
+
+<section class="section" id="supply-note"><div class="wrap">
+ <div class="section-head reveal"><div><span class="section-index">02 / Supply Note</span><h2>Size classes with fictional labels</h2></div><p class="section-note">Two seedling size classes are used throughout the proofs. The labels are fictional fixtures and the nominal widths are stated beside each class.</p></div>
+ <div class="note-card reveal"><div><h3>Reusable trays, stated widths</h3><p>Reusable trays arranged for potted seedlings of different nominal widths. Designed for small nursery buyers. Cell width changes with the layout; the seedling class stays independent.</p></div><div class="size-list"><div class="size-row"><span>Small plug · label S-6</span><b>6 cm</b></div><div class="size-row"><span>Large pot · label L-9</span><b>9 cm</b></div><div class="size-row"><span>6-cell tray width</span><b>12 cm</b></div><div class="size-row"><span>12-cell tray width</span><b>7 cm</b></div></div></div>
+</div></section>
+
+
 
 <section class="section" id="seedling-choice"><div class="wrap">
  <div class="section-head reveal"><div><span class="section-index">03 / Seedling Choice</span><h2>Mark crowded cells</h2></div><p class="section-note">Two size classes. Fixture fit compares the seedling width with the cell width and marks crowded cells in words beside the preview.</p></div>
